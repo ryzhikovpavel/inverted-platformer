@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="ButtonControls.uss" />
+    <ui:VisualElement name="button-controls-root" class="touch-controls-root" picking-mode="Ignore">
+        <ui:VisualElement name="move-group" class="control-group move-group" picking-mode="Ignore">
+            <ui:VisualElement name="btn-left" class="touch-btn move-btn">
+                <ui:Label text="&lt;" class="touch-btn-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="btn-right" class="touch-btn move-btn">
+                <ui:Label text="&gt;" class="touch-btn-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="action-group" class="control-group action-group">
+            <ui:VisualElement name="btn-jump" class="touch-btn jump-btn">
+                <ui:Label text="^" class="touch-btn-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

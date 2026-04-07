@@ -1,0 +1,54 @@
+.touch-controls-root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 20px 60px 10% 60px;
+
+}
+
+.control-group {
+    flex-direction: row;
+    align-items: flex-end;
+
+}
+
+.touch-btn {
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-width: 2px;
+    border-color: rgba(255, 255, 255, 0.5);
+    justify-content: center;
+    align-items: center;
+    margin: 0 10px;
+    transition-property: opacity, scale;
+    transition-duration: 0.08s;
+}
+
+.touch-btn.pressed {
+    opacity: 0.6;
+    scale: 0.92 0.92;
+}
+
+.jump-btn {
+    width: 140px;
+    height: 140px;
+    border-radius: 70px;
+}
+
+.touch-btn-label {
+    font-size: 36px;
+    color: white;
+    -unity-text-align: middle-center;
+
+}
+
+.layout-left-hand {
+    flex-direction: row-reverse;
+}

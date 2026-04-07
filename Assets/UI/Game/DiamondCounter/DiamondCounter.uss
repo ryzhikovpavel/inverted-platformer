@@ -1,0 +1,28 @@
+.diamond-counter {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(87, 61, 38);
+    border-width: 4px;
+    border-color: rgb(62, 42, 25);
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+.diamond-icon {
+    width: 36px;
+    height: 28px;
+    background-image: url("project://database/Assets/Sprites/12-Live%20and%20Coins/Big%20Diamond%20Idle%20(18x14).png?fileID=8906326277257391100&guid=5c4846f500c38484b803b12a13ed9235&type=3#Big Diamond Idle_0");
+    -unity-background-scale-mode: scale-to-fit;
+    margin-right: 8px;
+}
+
+.diamond-count-label {
+    font-size: 28px;
+    color: rgb(240, 215, 160);
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    min-width: 40px;
+}

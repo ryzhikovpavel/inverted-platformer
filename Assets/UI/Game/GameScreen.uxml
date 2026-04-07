@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="../Settings/SettingsScreen.uss" />
+    <ui:Template name="ButtonControls" src="TouchControls/ButtonControls.uxml" />
+    <ui:Template name="JoystickControls" src="TouchControls/JoystickControls.uxml" />
+    <ui:Template name="DiamondCounter" src="DiamondCounter/DiamondCounter.uxml" />
+    <ui:VisualElement name="game-screen" picking-mode="Ignore" style="flex-grow: 1;">
+        <ui:Instance template="ButtonControls" picking-mode="Ignore" style="flex-grow: 1; position: absolute; left: 0; right: 0; top: 0; bottom: 0;" />
+        <ui:Instance template="JoystickControls" picking-mode="Ignore" style="flex-grow: 1; position: absolute; left: 0; right: 0; top: 0; bottom: 0;" />
+        <ui:Instance template="DiamondCounter" />
+        <ui:Button name="settings-toggle-btn" class="settings-toggle-btn">
+            <ui:Label text="&#x2699;" class="gear-label" picking-mode="Ignore" />
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="SettingsScreen.uss" />
+    <ui:VisualElement name="settings-overlay" class="settings-overlay settings-overlay--hidden">
+        <ui:VisualElement name="settings-panel" class="settings-panel">
+            <ui:VisualElement class="panel-header">
+                <ui:Label text="SETTINGS" class="settings-title" />
+                <ui:Button name="settings-close-btn" class="close-btn">
+                    <ui:Label text="&#x2716;" class="close-label" />
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement class="panel-divider" />
+            <ui:VisualElement class="panel-content">
+                <ui:VisualElement class="settings-group">
+                    <ui:Label text="CONTROLS" class="settings-label" />
+                    <ui:RadioButtonGroup name="control-type-group" class="settings-radio-group" choices="Buttons,Joystick" value="0" />
+                </ui:VisualElement>
+                <ui:VisualElement class="settings-group">
+                    <ui:Label text="LAYOUT" class="settings-label" />
+                    <ui:RadioButtonGroup name="control-hand-group" class="settings-radio-group" choices="Right,Left" value="0" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

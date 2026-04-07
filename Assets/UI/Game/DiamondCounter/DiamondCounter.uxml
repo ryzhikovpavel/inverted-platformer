@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="DiamondCounter.uss" />
+    <ui:VisualElement name="diamond-counter" class="diamond-counter" picking-mode="Ignore">
+        <ui:VisualElement class="diamond-icon" picking-mode="Ignore" />
+        <ui:Label name="diamond-count-label" text="0" class="diamond-count-label" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

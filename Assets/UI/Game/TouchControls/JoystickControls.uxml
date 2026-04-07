@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="JoystickControls.uss" />
+    <ui:VisualElement name="joystick-controls-root" class="touch-controls-root" picking-mode="Ignore">
+        <ui:VisualElement name="joystick-group" class="control-group joystick-group" picking-mode="Ignore">
+            <ui:VisualElement name="joystick-zone" class="joystick-zone">
+                <ui:VisualElement name="joystick-handle" class="joystick-handle" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="action-group" class="control-group action-group" picking-mode="Ignore">
+            <ui:VisualElement name="btn-jump" class="touch-btn jump-btn">
+                <ui:Label text="^" class="touch-btn-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
